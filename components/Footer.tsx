@@ -22,12 +22,10 @@ export function Footer() {
           <p>{footer.rights}</p>
           <p>{footer.origin}</p>
         </div>
-        <div className="footer-founders" aria-label="ArcLeap AI founders">
-          {footer.founders.map((founder) => (
-            <p key={founder.name}>
-              {founder.role}: <span>{founder.name}</span>
-            </p>
-          ))}
+        <div className="footer-founders">
+          <p>
+            {footer.founder.label} <span>{footer.founder.name}</span>
+          </p>
         </div>
       </div>
     </footer>

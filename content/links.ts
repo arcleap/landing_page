@@ -13,10 +13,7 @@ export const footer = {
   label: "CONTACT",
   question: "Building something for people?",
   ask: "We’d like to hear from you.",
-  founders: [
-    { role: "Co-Founder & CEO", name: "Jin Miao" },
-    { role: "Co-Founder", name: "Yifan Wang" },
-  ],
+  founder: { label: "Founded by", name: "Jin Miao" },
   rights: `© ${new Date().getFullYear()} ArcLeap AI, Inc.`,
   origin: "A US company · Founded in Silicon Valley, California",
 } as const;
