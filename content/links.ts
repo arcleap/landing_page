@@ -15,7 +15,6 @@ export const footer = {
   ask: "We’d like to hear from you.",
   founders: [
     { role: "Co-Founder & CEO", name: "Jin Miao" },
-    { role: "Co-Founder", name: "Qi Guo" },
     { role: "Co-Founder", name: "Yifan Wang" },
   ],
   rights: `© ${new Date().getFullYear()} ArcLeap AI, Inc.`,
