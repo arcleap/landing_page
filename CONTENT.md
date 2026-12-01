@@ -47,7 +47,7 @@ The page stays deliberately vague. It states the headline, says who it is for, a
 - **Building something for people?** We’d like to hear from you.
 - Display `contact@arcleap.ai`.
 - Footer line under the copyright: `A US COMPANY · FOUNDED IN SILICON VALLEY, CALIFORNIA`.
-- Include the low-profile attribution `Co-Founder & CEO: Jin Miao`, `Co-Founder: Qi Guo`, and `Co-Founder: Yifan Wang`.
+- Include the low-profile attribution `Founded by Jin Miao`.
 - No founder biographies, portraits, hiring copy, request form, or public uploads.
 
 ## Copy in this revision
