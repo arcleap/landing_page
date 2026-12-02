@@ -17,7 +17,7 @@ One screen:
 ## Navigation
 
 - ArcLeap AI wordmark → `#top`
-- Signals → `https://jinmiao.ai/signals`
+- Median Signal → `https://jinmiao.ai/signals` (the common picture everyone sees, named against the belief "The truest signal lives in the wild"; Jin, 2026-12-02)
 - Beliefs → `#beliefs` (hidden on phones)
 - Contact → `mailto:contact@arcleap.ai`
 - Light/dark theme button (light by default)

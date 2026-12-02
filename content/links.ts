@@ -1,5 +1,5 @@
 export const nav = [
-  { label: "Signals", href: "https://jinmiao.ai/signals" },
+  { label: "Median Signal", href: "https://jinmiao.ai/signals" },
   { label: "Beliefs", href: "#beliefs" },
 ] as const;
 
