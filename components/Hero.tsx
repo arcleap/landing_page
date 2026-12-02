@@ -7,8 +7,7 @@ export function Hero() {
     <section id="top" className="hero" aria-labelledby="hero-title">
       <div className="container">
         <SectionHead
-          name={hero.eyebrow}
-          aside={
+          name={
             <span className="status">
               <span className="status-dot" aria-hidden="true" />
               {hero.status}

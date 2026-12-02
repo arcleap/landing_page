@@ -24,7 +24,7 @@ One screen:
 
 ## 00 Hero
 
-- Frame: `ARCLEAP AI` · `CURRENTLY IN STEALTH` (no section numbers anywhere on the page)
+- Frame: `● CURRENTLY IN STEALTH` alone, top left (Jin removed the `ARCLEAP AI` label there on 2026-12-02; no section numbers anywhere on the page)
 - Above the H1: `BY PEOPLE · FOR PEOPLE · THROUGH AI`
 - H1: **The human layer of AI** in racing green, Poppins Light, with "AI" in Medium; no full stop. Each of its two lines stays on one line at every width.
 - Body: **Founded in Silicon Valley. We’re working on what comes next.** Say "Founded in Silicon Valley" once; no "US company" (Jin, 2026-12-02).

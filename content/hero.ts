@@ -1,5 +1,4 @@
 export const hero = {
-  eyebrow: "ARCLEAP AI",
   status: "CURRENTLY IN STEALTH",
   line: "By people · For people · Through AI",
   h1: {

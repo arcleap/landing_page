@@ -10,7 +10,7 @@ export function SectionHead({
   id,
 }: {
   number?: string;
-  name: string;
+  name: ReactNode;
   aside?: ReactNode;
   id?: string;
 }) {
