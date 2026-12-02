@@ -1,23 +1,14 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Geist_Mono, Inter, Inter_Tight } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
+// The brand typeface (team.arcleap.ai/p/brand-system): light 300 for titles,
+// regular 400 for text, medium 500 for short lead words, never bold.
+const poppins = Poppins({
   subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const interTight = Inter_Tight({
-  subsets: ["latin"],
-  variable: "--font-inter-tight",
-  display: "swap",
-});
-
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-geist-mono",
+  weight: ["300", "400", "500"],
+  variable: "--font-poppins",
   display: "swap",
 });
 
@@ -33,14 +24,14 @@ const themeInitScript = `
 
 const isPreview = process.env.VERCEL_ENV === "preview";
 const siteDescription =
-  "ArcLeap AI predicts how people will move and feel when their world changes: a new product, a new space or a robot at their side.";
+  "ArcLeap AI: by people, for people, through AI. Founded in Silicon Valley, currently in stealth.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://arcleap.ai"),
-  title: "ArcLeap AI — The Human Layer of Any World",
+  title: "ArcLeap AI — The Human Layer of AI",
   description: siteDescription,
   openGraph: {
-    title: "ArcLeap AI — The Human Layer of Any World",
+    title: "ArcLeap AI — The Human Layer of AI",
     description: siteDescription,
     url: "https://arcleap.ai/",
     siteName: "ArcLeap AI",
@@ -49,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ArcLeap AI — The Human Layer of Any World",
+    title: "ArcLeap AI — The Human Layer of AI",
     description: siteDescription,
   },
   alternates: {
@@ -72,10 +63,10 @@ const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "ArcLeap AI",
-  legalName: "ArcLeap Inc.",
+  legalName: "ArcLeap AI, Inc.",
   url: "https://arcleap.ai/",
   description: siteDescription,
-  slogan: "Predict how people will respond, before you change their world.",
+  slogan: "By people, for people, through AI.",
   founder: [{ "@type": "Person", name: "Jin Miao", jobTitle: "Founder & CEO" }],
   foundingDate: "2026",
   foundingLocation: {
@@ -88,7 +79,7 @@ const orgJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning className={`${inter.variable} ${interTight.variable} ${geistMono.variable}`}>
+    <html lang="en" data-theme="light" suppressHydrationWarning className={poppins.variable}>
       <head>
         <script
           type="application/ld+json"

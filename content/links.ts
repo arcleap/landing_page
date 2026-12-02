@@ -1,6 +1,6 @@
 export const nav = [
   { label: "Signals", href: "https://jinmiao.ai/signals" },
-  { label: "Direction", href: "#approach" },
+  { label: "Beliefs", href: "#beliefs" },
 ] as const;
 
 export const site = {
@@ -9,11 +9,6 @@ export const site = {
 
 export const footer = {
   email: "contact@arcleap.ai",
-  number: "03",
-  label: "CONTACT",
-  question: "Building something for people?",
-  ask: "We’d like to hear from you.",
   founder: { label: "Founded by", name: "Jin Miao" },
   rights: `© ${new Date().getFullYear()} ArcLeap AI, Inc.`,
-  origin: "A US company · Founded in Silicon Valley, California",
 } as const;

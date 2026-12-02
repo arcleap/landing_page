@@ -1,56 +1,58 @@
 # ArcLeap AI — Public Content Spec
 
 **Status:** Stealth staging page, Swiss × hairline · production publication requires Jin’s approval of the exact SHA
-**Updated:** 2026-10-27
-**Authority:** `_ARCLEAP — Source of Truth.md` public positioning and homepage ruling revised 2026-10-09
+**Updated:** 2026-12-02
+**Authority:** `_ARCLEAP — Source of Truth.md` public positioning; this page follows Jin’s 2026-12-02 direction
 
-The page stays deliberately vague. It states the headline, says who it is for, and how far it reaches. It does not explain method, the forecast loop, distributions, data strategy, partners, architecture, datasets, experiments, customers, pricing, or fundraising.
+The page stays deliberately high level and says nothing concrete: no method, product, sector, data, partners, customers, pricing, or fundraising. On 2026-12-02 Jin asked for a line in the spirit of "by human, for human, via AI" and picked design H from the hero candidates, with his own edits.
 
 ## Page structure
 
-1. 00 ArcLeap AI — hero with Fig. 01
-2. 01 Direction
-3. 02 Any world
-4. 03 Contact and footer
+One screen:
+
+1. Hero with Fig. 01
+2. What we believe
+3. Footer
 
 ## Navigation
 
 - ArcLeap AI wordmark → `#top`
 - Signals → `https://jinmiao.ai/signals`
-- Direction → `#approach`
+- Beliefs → `#beliefs` (hidden on phones)
 - Contact → `mailto:contact@arcleap.ai`
-- Light/dark theme button
+- Light/dark theme button (light by default)
 
 ## 00 Hero
 
-- Frame: `00` `ARCLEAP AI` · `CURRENTLY IN STEALTH`
-- Above the H1: `A US COMPANY · FOUNDED IN SILICON VALLEY` (Jin asked on 2026-11-04 for the page to say plainly that ArcLeap is a US company founded in Silicon Valley; the footer and the link-preview image say it too)
-- H1: **The human layer of any world.** (“of any world.” in the accent)
-- Body: **We’re building one model that predicts how people will move and feel when their world changes, whether that’s a new product, a new space or a robot at their side.**
-- CTAs: **Get in touch** → `mailto:contact@arcleap.ai` · **Our direction** → `#approach`
-- Fig. 01 caption: `FIG. 01` · `MOVE THE POINTER TO INTRODUCE A CHANGE` · live `X 000 · Y 000` read-out
+- Frame: `ARCLEAP AI` · `CURRENTLY IN STEALTH` (no section numbers anywhere on the page)
+- Above the H1: `BY PEOPLE · FOR PEOPLE · THROUGH AI`
+- H1: **The human layer of AI** in racing green, Poppins Light, with "AI" in Medium; no full stop. Each of its two lines stays on one line at every width.
+- Body: **Founded in Silicon Valley. We’re working on what comes next.** Say "Founded in Silicon Valley" once; no "US company" (Jin, 2026-12-02).
+- **Get in touch** → `mailto:contact@arcleap.ai`, with `contact@arcleap.ai` shown beside it
+- Fig. 01: sixteen people around a circle, AI at the centre, dashed lines to three of them. While the pointer is over it, the ring ticks clockwise one person a second, like a clock; it stops where it is when the pointer leaves, and doesn't move under reduced motion. Caption: `PEOPLE ALL THE WAY AROUND`.
 
-## 01 Direction
+## What we believe
 
-- H2: **Built for people.**
-- **Almost everything that gets built is built for people. Today’s AI is learning to make things and to model what people say and choose. We work on the other side: what people will physically do, and how they’ll feel, before anything is built.**
+Three beliefs, each a small line drawing and a one-line headline, with no numbers and no explanation lines (Jin, 2026-12-02):
 
-## 02 Any world
+1. **The truest signal lives in the wild.** (people outdoors, a green dot over one of them)
+2. **People are the final judge.** (a row of people, lines up to one green node)
+3. **Every change lands on someone.** (a green dot dropping onto one person, ripples at their feet)
 
-- H2: **1 cm to 1 km.**
-- **From something held in a hand to a whole city, every change lands on someone. We predict how they’ll respond, in body and mind, at any scale.**
-- Fig. 02 caption: `FIG. 02` · `POINT AT A RING TO READ ITS SCALE` · live read-out from `1 CM` to `1 KM`
-- No list of sectors (products, spaces, robots): Jin ruled them too concrete on 2026-10-27.
+Every headline fits on one line at every screen width: its size follows its column's width and it never wraps. Three columns from 1100px up, stacked below. Keep beliefs general: nothing here may say what ArcLeap is building.
 
-## 03 Contact and footer
+## Type and color
 
-- **Building something for people?** We’d like to hear from you.
-- Display `contact@arcleap.ai`.
-- Footer line under the copyright: `A US COMPANY · FOUNDED IN SILICON VALLEY, CALIFORNIA`.
-- Include the low-profile attribution `Founded by Jin Miao`.
+Brand system (team.arcleap.ai/p/brand-system): Poppins throughout (titles light 300, text regular 400, short lead words medium 500, never bold). Racing green `#0B4430` for what is ours: logo and wordmark, titles, the Get in touch button. Ink `#1A1F1D`, text `#424946`, muted `#69716D`, hairlines `#E1E6E3`. People are outlined pictograms with a pale racing-green fill (`#E2E9E6`) and a ground ring; the world is drawn in greys. The brand's body red, mind blue and P² tangerine stay off this page: each means one thing the page doesn't show.
+
+## Footer
+
+- `© <year> ArcLeap AI, Inc.` and `Founded by Jin Miao`. Nothing that repeats the hero.
 - No founder biographies, portraits, hiring copy, request form, or public uploads.
 
 ## Copy in this revision
+
+Staging revision of 2026-12-02, pending Jin’s approval: the one-screen page above replaces the hero, Direction ("Built for people."), Any world ("1 cm to 1 km.") and Contact sections. The earlier notes below are history.
 
 Staging proposal of 2026-10-27, pending Jin’s approval. The headline and hero body come from Jin’s positioning line; “Built for people.” and its paragraph from the trailer’s opening; “1 cm to 1 km.” from the trailer’s scale scene; the contact question follows the new direction. “Currently in stealth” and “Get in touch” are unchanged. Nothing else from the trailer goes on the page.
 
@@ -68,8 +70,9 @@ A locked page for the demos and the investor deck. Jin plays the demos live in p
 
 ## Metadata
 
-- Title: `ArcLeap AI — Physicality and Psychology, Predicted Together`
-- Description: “ArcLeap AI is building predictive intelligence for how people respond when the physical world changes.”
+- Title: `ArcLeap AI — The Human Layer of AI`
+- Description: “ArcLeap AI: by people, for people, through AI. Founded in Silicon Valley, currently in stealth.”
+- Link-preview image: the frame (`FOUNDED IN SILICON VALLEY · CURRENTLY IN STEALTH`), the by / for / through line and the H1.
 - Canonical: `https://arcleap.ai/`
 - Preview adds `noindex, nofollow` metadata and `X-Robots-Tag: noindex, nofollow, noarchive`.
 
