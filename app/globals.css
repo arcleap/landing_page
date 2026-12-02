@@ -888,9 +888,28 @@ a {
   margin: 0;
 }
 
+/* "© 2026 ArcLeap AI, Inc. · Silicon Valley, California" on one line; on
+   phones the two parts stack, without the dot. */
 .footer-legal {
-  display: grid;
-  gap: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0;
+}
+
+.footer-place::before {
+  content: "·";
+  content: "·" / "";
+  margin: 0 0.6em;
+}
+
+@media (max-width: 560px) {
+  .footer-legal {
+    flex-direction: column;
+  }
+
+  .footer-place::before {
+    content: none;
+  }
 }
 
 .footer-founders {

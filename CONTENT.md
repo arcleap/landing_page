@@ -47,7 +47,7 @@ Brand system (team.arcleap.ai/p/brand-system): Poppins throughout (titles light 
 
 ## Footer
 
-- `© <year> ArcLeap AI, Inc.` and `Founded by Jin Miao`. Nothing that repeats the hero.
+- Left: `© <year> ArcLeap AI, Inc. · Silicon Valley, California` (place added by Jin on 2026-12-02; stacks on two lines on phones). Right: `Founded by Jin Miao`.
 - No founder biographies, portraits, hiring copy, request form, or public uploads.
 
 ## Copy in this revision

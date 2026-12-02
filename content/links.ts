@@ -11,4 +11,5 @@ export const footer = {
   email: "contact@arcleap.ai",
   founder: { label: "Founded by", name: "Jin Miao" },
   rights: `© ${new Date().getFullYear()} ArcLeap AI, Inc.`,
+  place: "Silicon Valley, California",
 } as const;
