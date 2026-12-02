@@ -10,24 +10,40 @@ The page stays deliberately high level and says nothing concrete: no method, pro
 
 One screen:
 
-1. 00 ArcLeap AI: hero with Fig. 01
-2. Footer
+1. Hero with Fig. 01
+2. What we believe
+3. Footer
 
 ## Navigation
 
 - ArcLeap AI wordmark → `#top`
 - Signals → `https://jinmiao.ai/signals`
+- Beliefs → `#beliefs` (hidden on phones)
 - Contact → `mailto:contact@arcleap.ai`
 - Light/dark theme button (light by default)
 
 ## 00 Hero
 
-- Frame: `00` `ARCLEAP AI` · `CURRENTLY IN STEALTH`
-- Above the H1, in the accent: `BY PEOPLE · FOR PEOPLE · THROUGH AI`
-- H1: **The human layer of AI** ("AI" in the accent, no full stop)
+- Frame: `ARCLEAP AI` · `CURRENTLY IN STEALTH` (no section numbers anywhere on the page)
+- Above the H1: `BY PEOPLE · FOR PEOPLE · THROUGH AI`
+- H1: **The human layer of AI** in racing green, Poppins Light, with "AI" in Medium; no full stop. Each of its two lines stays on one line at every width.
 - Body: **Founded in Silicon Valley. We’re working on what comes next.** Say "Founded in Silicon Valley" once; no "US company" (Jin, 2026-12-02).
 - **Get in touch** → `mailto:contact@arcleap.ai`, with `contact@arcleap.ai` shown beside it
 - Fig. 01: sixteen people around a circle, AI at the centre, dashed lines to three of them. While the pointer is over it, the ring ticks clockwise one person a second, like a clock; it stops where it is when the pointer leaves, and doesn't move under reduced motion. Caption: `PEOPLE ALL THE WAY AROUND`.
+
+## What we believe
+
+Three beliefs, each a small line drawing and a one-line headline, with no numbers and no explanation lines (Jin, 2026-12-02):
+
+1. **The truest signal lives in the wild.** (people outdoors, a green dot over one of them)
+2. **People are the final judge.** (a row of people, lines up to one green node)
+3. **Every change lands on someone.** (a green dot dropping onto one person, ripples at their feet)
+
+Every headline fits on one line at every screen width: its size follows its column's width and it never wraps. Three columns from 1100px up, stacked below. Keep beliefs general: nothing here may say what ArcLeap is building.
+
+## Type and color
+
+Brand system (team.arcleap.ai/p/brand-system): Poppins throughout (titles light 300, text regular 400, short lead words medium 500, never bold). Racing green `#0B4430` for what is ours: logo and wordmark, titles, the Get in touch button. Ink `#1A1F1D`, text `#424946`, muted `#69716D`, hairlines `#E1E6E3`. People are outlined pictograms with a pale racing-green fill (`#E2E9E6`) and a ground ring; the world is drawn in greys. The brand's body red, mind blue and P² tangerine stay off this page: each means one thing the page doesn't show.
 
 ## Footer
 

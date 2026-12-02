@@ -7,7 +7,6 @@ export function Hero() {
     <section id="top" className="hero" aria-labelledby="hero-title">
       <div className="container">
         <SectionHead
-          number="00"
           name={hero.eyebrow}
           aside={
             <span className="status">
@@ -22,7 +21,7 @@ export function Hero() {
             <h1 id="hero-title">
               <span>{hero.h1.lead}</span>{" "}
               <span>
-                {hero.h1.tail} <span className="accent-text">{hero.h1.accent}</span>
+                {hero.h1.tail} <span className="lead-word">{hero.h1.accent}</span>
               </span>
             </h1>
             <p className="hero-body">{hero.body}</p>

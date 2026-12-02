@@ -36,7 +36,7 @@ export default function OpenGraphImage() {
         <span style={{ color: "#69716d" }}>FOUNDED IN SILICON VALLEY · CURRENTLY IN STEALTH</span>
       </div>
       <div style={{ display: "flex", flexDirection: "column", maxWidth: 1060 }}>
-        <div style={{ fontSize: 24, letterSpacing: 2.5, color: "#0b4430" }}>
+        <div style={{ fontSize: 24, letterSpacing: 2.5, color: "#424946" }}>
           BY PEOPLE · FOR PEOPLE · THROUGH AI
         </div>
         <div
@@ -44,15 +44,16 @@ export default function OpenGraphImage() {
             display: "flex",
             flexDirection: "column",
             marginTop: 28,
+            color: "#0b4430",
             fontSize: 104,
-            fontWeight: 500,
-            lineHeight: 0.96,
-            letterSpacing: -5,
+            fontWeight: 400,
+            lineHeight: 0.98,
+            letterSpacing: -4,
           }}
         >
           <span>The human</span>
           <span style={{ display: "flex" }}>
-            layer of&nbsp;<span style={{ color: "#0b4430" }}>AI</span>
+            layer of AI
           </span>
         </div>
       </div>

@@ -1,23 +1,14 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Geist_Mono, Inter, Inter_Tight } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
+// The brand typeface (team.arcleap.ai/p/brand-system): light 300 for titles,
+// regular 400 for text, medium 500 for short lead words, never bold.
+const poppins = Poppins({
   subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const interTight = Inter_Tight({
-  subsets: ["latin"],
-  variable: "--font-inter-tight",
-  display: "swap",
-});
-
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-geist-mono",
+  weight: ["300", "400", "500"],
+  variable: "--font-poppins",
   display: "swap",
 });
 
@@ -88,7 +79,7 @@ const orgJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning className={`${inter.variable} ${interTight.variable} ${geistMono.variable}`}>
+    <html lang="en" data-theme="light" suppressHydrationWarning className={poppins.variable}>
       <head>
         <script
           type="application/ld+json"

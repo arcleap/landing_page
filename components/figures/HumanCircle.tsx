@@ -50,7 +50,7 @@ export function HumanCircle({ caption }: { caption: string }) {
           {Array.from({ length: PEOPLE }, (_, i) => (
             <g
               key={i}
-              className={LIT.has(i) ? "lit" : undefined}
+              className={LIT.has(i) ? "person lit" : "person"}
               transform={`rotate(${i * STEP} 300 290)`}
             >
               <rect x="293" y="66" width="14" height="24" rx="7" />
