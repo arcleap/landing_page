@@ -1,5 +1,5 @@
 import { hero } from "@/content/hero";
-import { CrowdField } from "@/components/figures/CrowdField";
+import { HumanCircle } from "@/components/figures/HumanCircle";
 import { SectionHead } from "@/components/SectionHead";
 
 export function Hero() {
@@ -18,9 +18,12 @@ export function Hero() {
         />
         <div className="grid hero-grid">
           <div className="hero-copy">
-            <p className="hero-origin">{hero.origin}</p>
+            <p className="hero-line">{hero.line}</p>
             <h1 id="hero-title">
-              <span>{hero.h1.lead}</span> <span className="accent-text">{hero.h1.accent}</span>
+              <span>{hero.h1.lead}</span>{" "}
+              <span>
+                {hero.h1.tail} <span className="accent-text">{hero.h1.accent}</span>
+              </span>
             </h1>
             <p className="hero-body">{hero.body}</p>
             <div className="actions">
@@ -28,14 +31,13 @@ export function Hero() {
                 <span>{hero.cta.label}</span>
                 <span aria-hidden="true">→</span>
               </a>
-              <a className="text-link" href={hero.secondary.href}>
-                <span>{hero.secondary.label}</span>
-                <span aria-hidden="true">↓</span>
+              <a className="text-link hero-email" href={`mailto:${hero.email}`}>
+                {hero.email}
               </a>
             </div>
           </div>
           <div className="hero-figure">
-            <CrowdField />
+            <HumanCircle caption={hero.figure.caption} />
           </div>
         </div>
       </div>

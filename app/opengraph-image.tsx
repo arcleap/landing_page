@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "ArcLeap AI — The human layer of any world";
+export const alt = "ArcLeap AI — The human layer of AI";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -33,24 +33,27 @@ export default function OpenGraphImage() {
           <span style={{ color: "#0b4430" }}>00</span>
           <span>ARCLEAP AI</span>
         </div>
-        <span style={{ color: "#69716d" }}>SILICON VALLEY, USA · CURRENTLY IN STEALTH</span>
+        <span style={{ color: "#69716d" }}>FOUNDED IN SILICON VALLEY · CURRENTLY IN STEALTH</span>
       </div>
       <div style={{ display: "flex", flexDirection: "column", maxWidth: 1060 }}>
+        <div style={{ fontSize: 24, letterSpacing: 2.5, color: "#0b4430" }}>
+          BY PEOPLE · FOR PEOPLE · THROUGH AI
+        </div>
         <div
           style={{
             display: "flex",
             flexDirection: "column",
-            fontSize: 80,
+            marginTop: 28,
+            fontSize: 104,
             fontWeight: 500,
-            lineHeight: 1,
-            letterSpacing: -3.5,
+            lineHeight: 0.96,
+            letterSpacing: -5,
           }}
         >
-          The human layer
-          <span style={{ color: "#0b4430" }}>of any world.</span>
-        </div>
-        <div style={{ marginTop: 32, fontSize: 24, color: "#69716d" }}>
-          One model that predicts how people will move and feel when their world changes, whether that’s a new product, a new space or a robot at their side.
+          <span>The human</span>
+          <span style={{ display: "flex" }}>
+            layer of&nbsp;<span style={{ color: "#0b4430" }}>AI</span>
+          </span>
         </div>
       </div>
     </div>,
