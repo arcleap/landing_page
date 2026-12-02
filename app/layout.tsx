@@ -72,7 +72,7 @@ const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "ArcLeap AI",
-  legalName: "ArcLeap Inc.",
+  legalName: "ArcLeap AI, Inc.",
   url: "https://arcleap.ai/",
   description: siteDescription,
   slogan: "Predict how people will respond, before you change their world.",
